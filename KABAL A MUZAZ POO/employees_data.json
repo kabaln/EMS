@@ -1,0 +1,303 @@
+{
+  "EMP001": {
+    "type": "Manager",
+    "name": "Alice Johnson",
+    "age": 42,
+    "email": "alice.j@comp.com",
+    "phone": "1002003001",
+    "employee_id": "EMP001",
+    "department": "Engineering",
+    "base_salary": 8000.0,
+    "hire_date": "2026-07-15",
+    "tasks": [],
+    "team_size": 12
+  },
+  "EMP002": {
+    "type": "Developer",
+    "name": "Bob Smith",
+    "age": 30,
+    "email": "bob.s@comp.com",
+    "phone": "1002003002",
+    "employee_id": "EMP002",
+    "department": "Engineering",
+    "base_salary": 6000.0,
+    "hire_date": "2026-07-15",
+    "tasks": [],
+    "programming_languages": [
+      "Python",
+      "Java"
+    ],
+    "overtime_hours": 20.0
+  },
+  "EMP003": {
+    "type": "Developer",
+    "name": "Charlie Brown",
+    "age": 28,
+    "email": "charlie.b@comp.com",
+    "phone": "1002003003",
+    "employee_id": "EMP003",
+    "department": "Engineering",
+    "base_salary": 5500.0,
+    "hire_date": "2026-07-15",
+    "tasks": [],
+    "programming_languages": [
+      "JavaScript",
+      "React"
+    ],
+    "overtime_hours": 10.0
+  },
+  "EMP004": {
+    "type": "Manager",
+    "name": "Diana Prince",
+    "age": 38,
+    "email": "diana.p@comp.com",
+    "phone": "1002003004",
+    "employee_id": "EMP004",
+    "department": "Sales",
+    "base_salary": 7500.0,
+    "hire_date": "2026-07-15",
+    "tasks": [],
+    "team_size": 8
+  },
+  "EMP005": {
+    "type": "Intern",
+    "name": "Evan Wright",
+    "age": 22,
+    "email": "evan.w@comp.com",
+    "phone": "1002003005",
+    "employee_id": "EMP005",
+    "department": "Marketing",
+    "base_salary": 3000.0,
+    "hire_date": "2026-07-15",
+    "tasks": [],
+    "school": "UNH",
+    "duration_months": 6
+  },
+  "EMP006": {
+    "type": "Intern",
+    "name": "Fiona Green",
+    "age": 21,
+    "email": "fiona.g@comp.com",
+    "phone": "1002003006",
+    "employee_id": "EMP006",
+    "department": "Engineering",
+    "base_salary": 3500.0,
+    "hire_date": "2026-07-15",
+    "tasks": [],
+    "school": "MIT",
+    "duration_months": 3
+  },
+  "EMP007": {
+    "type": "Manager",
+    "name": "George Lucas",
+    "age": 45,
+    "email": "george.l@comp.com",
+    "phone": "1002003007",
+    "employee_id": "EMP007",
+    "department": "Finance",
+    "base_salary": 9000.0,
+    "hire_date": "2026-07-15",
+    "tasks": [],
+    "team_size": 5
+  },
+  "EMP008": {
+    "type": "Developer",
+    "name": "Hermione Granger",
+    "age": 26,
+    "email": "hermione.g@comp.com",
+    "phone": "1002003008",
+    "employee_id": "EMP008",
+    "department": "Finance",
+    "base_salary": 6500.0,
+    "hire_date": "2026-07-15",
+    "tasks": [],
+    "programming_languages": [
+      "Python",
+      "SQL"
+    ],
+    "overtime_hours": 15.0
+  },
+  "EMP009": {
+    "type": "Developer",
+    "name": "Ian McKellen",
+    "age": 35,
+    "email": "ian.m@comp.com",
+    "phone": "1002003009",
+    "employee_id": "EMP009",
+    "department": "Marketing",
+    "base_salary": 5800.0,
+    "hire_date": "2026-07-15",
+    "tasks": [],
+    "programming_languages": [
+      "HTML",
+      "CSS"
+    ],
+    "overtime_hours": 5.0
+  },
+  "EMP010": {
+    "type": "Intern",
+    "name": "Jack Sparrow",
+    "age": 23,
+    "email": "jack.s@comp.com",
+    "phone": "1002003010",
+    "employee_id": "EMP010",
+    "department": "HR",
+    "base_salary": 2800.0,
+    "hire_date": "2026-07-15",
+    "tasks": [],
+    "school": "Harvard",
+    "duration_months": 4
+  },
+  "EMP011": {
+    "type": "Manager",
+    "name": "Kara Zor-El",
+    "age": 33,
+    "email": "kara.z@comp.com",
+    "phone": "1002003011",
+    "employee_id": "EMP011",
+    "department": "Operations",
+    "base_salary": 8200.0,
+    "hire_date": "2026-07-15",
+    "tasks": [],
+    "team_size": 10
+  },
+  "EMP012": {
+    "type": "Developer",
+    "name": "Liam Neeson",
+    "age": 40,
+    "email": "liam.n@comp.com",
+    "phone": "1002003012",
+    "employee_id": "EMP012",
+    "department": "Operations",
+    "base_salary": 7000.0,
+    "hire_date": "2026-07-15",
+    "tasks": [],
+    "programming_languages": [
+      "C++",
+      "Python"
+    ],
+    "overtime_hours": 0.0
+  },
+  "EMP013": {
+    "type": "Developer",
+    "name": "Mia Wallace",
+    "age": 29,
+    "email": "mia.w@comp.com",
+    "phone": "1002003013",
+    "employee_id": "EMP013",
+    "department": "Sales",
+    "base_salary": 5900.0,
+    "hire_date": "2026-07-15",
+    "tasks": [],
+    "programming_languages": [
+      "Salesforce",
+      "Apex"
+    ],
+    "overtime_hours": 25.0
+  },
+  "EMP014": {
+    "type": "Intern",
+    "name": "Noah Centineo",
+    "age": 20,
+    "email": "noah.c@comp.com",
+    "phone": "1002003014",
+    "employee_id": "EMP014",
+    "department": "Finance",
+    "base_salary": 3200.0,
+    "hire_date": "2026-07-15",
+    "tasks": [],
+    "school": "Yale",
+    "duration_months": 2
+  },
+  "EMP015": {
+    "type": "Manager",
+    "name": "Olivia Pope",
+    "age": 41,
+    "email": "olivia.p@comp.com",
+    "phone": "1002003015",
+    "employee_id": "EMP015",
+    "department": "HR",
+    "base_salary": 8500.0,
+    "hire_date": "2026-07-15",
+    "tasks": [],
+    "team_size": 4
+  },
+  "EMP016": {
+    "type": "Developer",
+    "name": "Peter Parker",
+    "age": 24,
+    "email": "peter.p@comp.com",
+    "phone": "1002003016",
+    "employee_id": "EMP016",
+    "department": "Engineering",
+    "base_salary": 5200.0,
+    "hire_date": "2026-07-15",
+    "tasks": [],
+    "programming_languages": [
+      "Python",
+      "Django"
+    ],
+    "overtime_hours": 30.0
+  },
+  "EMP017": {
+    "type": "Developer",
+    "name": "Quinn Fabray",
+    "age": 27,
+    "email": "quinn.f@comp.com",
+    "phone": "1002003017",
+    "employee_id": "EMP017",
+    "department": "Marketing",
+    "base_salary": 5600.0,
+    "hire_date": "2026-07-15",
+    "tasks": [],
+    "programming_languages": [
+      "Ruby",
+      "Rails"
+    ],
+    "overtime_hours": 12.0
+  },
+  "EMP018": {
+    "type": "Intern",
+    "name": "Ryan Reynolds",
+    "age": 22,
+    "email": "ryan.r@comp.com",
+    "phone": "1002003018",
+    "employee_id": "EMP018",
+    "department": "Operations",
+    "base_salary": 3000.0,
+    "hire_date": "2026-07-15",
+    "tasks": [],
+    "school": "UCLA",
+    "duration_months": 6
+  },
+  "EMP019": {
+    "type": "Manager",
+    "name": "Sarah Connor",
+    "age": 39,
+    "email": "sarah.c@comp.com",
+    "phone": "1002003019",
+    "employee_id": "EMP019",
+    "department": "Engineering",
+    "base_salary": 8800.0,
+    "hire_date": "2026-07-15",
+    "tasks": [],
+    "team_size": 15
+  },
+  "EMP020": {
+    "type": "Developer",
+    "name": "Tom Holland",
+    "age": 25,
+    "email": "tom.h@comp.com",
+    "phone": "1002003020",
+    "employee_id": "EMP020",
+    "department": "HR",
+    "base_salary": 5400.0,
+    "hire_date": "2026-07-15",
+    "tasks": [],
+    "programming_languages": [
+      "Python",
+      "Pandas"
+    ],
+    "overtime_hours": 8.0
+  }
+}
